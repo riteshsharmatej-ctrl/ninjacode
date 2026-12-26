@@ -24,3 +24,4 @@ The production website is generated in the `dist/` folder.
 - Photos are loaded from remote Unsplash image URLs, so internet access is needed to display them.
 - The page includes demo content and demo-only forms; it is not connected to a real login, course-enrollment, or lead-submission backend.
 - Replace sample course claims, testimonials, partner names, and placeholder content with verified project information before presenting it as a real business website.
+- 
